@@ -1,3 +1,5 @@
+[![Docker Run](https://github.com/Oeht/docker-next/actions/workflows/ci.yml/badge.svg)](https://github.com/Oeht/docker-next/actions/workflows/ci.yml)
+
 # Next.js Dev Container Template — App-in-Volume Variant (Docker + Hot Reload, no host Node)
 
 This variant keeps the **entire Next.js app inside a Docker volume** and bind-mounts **only `src/` and `public/`** from your host.
